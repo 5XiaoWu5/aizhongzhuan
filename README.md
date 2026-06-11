@@ -10,6 +10,7 @@
 - 📊 **用量追踪** — 实时查看剩余额度，使用记录一目了然
 - 📚 **API文档** — 内置完整API调用文档，含 Python/cURL 示例
 - 🛡️ **安全管理** — 密钥哈希存储，密码加盐，HTTPS加密
+- 🍒 **一键导入 Cherry Studio** — 生成密钥后可一键复制配置，导入桌面客户端
 - 👑 **管理后台** — 用户管理、订单确认、模型定价、站点设置
 
 ## 🚀 快速开始
@@ -50,7 +51,39 @@ pm2 start server.js --name ai-relay
 pm2 save
 ```
 
-### 方式二：Docker
+### 🚂 Railway 部署（推荐，免费）
+
+Railway 是最简单的部署方式，自动从 GitHub 拉取并运行。
+
+**首次部署：**
+
+1. 把代码推送到 GitHub 仓库
+2. 打开 [railway.app](https://railway.app) → 用 GitHub 登录
+3. 点击 **「New Project」→「Deploy from GitHub repo」**
+4. 选择你的仓库，Railway 自动检测 Node.js 并部署
+5. 在项目 Settings → Variables 添加环境变量：
+   ```
+   ADMIN_EMAIL=你的邮箱
+   ADMIN_PASSWORD=你的密码
+   ```
+6. 部署完成后获得网址：`xxx.up.railway.app`
+
+**🔁 更新已部署的网站（重要！）：**
+
+Railway 会 **自动监控你的 GitHub 仓库**，你只需要：
+
+```bash
+# 在本地修改代码后，执行三步：
+git add .
+git commit -m "描述你改了什么"
+git push
+```
+
+推送后 Railway 会在 **1-2 分钟内自动重新部署**，无需任何手动操作！
+
+> 💡 去 Railway 项目页 → Settings → 可以看到部署日志，确认更新是否成功。
+
+### 方式三：Docker
 
 ```bash
 docker build -t ai-relay .
@@ -132,3 +165,36 @@ server {
 | Cursor | Cursor AI |
 
 管理员可在后台自由添加/删除/修改模型和定价。
+
+## 🍒 一键导入 Cherry Studio
+
+Cherry Studio 是一款免费的 AI 桌面客户端（[cherry-ai.com](https://cherry-ai.com)），支持 Windows/Mac/Linux。
+
+**导入步骤：**
+
+1. 在本站生成 API 密钥后，弹窗中点击「🍒 复制 Cherry 配置」
+2. 打开 Cherry Studio → 左下角 ⚙️ 设置 → 模型服务
+3. 点击「添加提供商」→ 粘贴 JSON 配置
+4. 保存后即可在 Cherry Studio 中使用所有模型
+
+## 🔁 修改网站 → 更新线上
+
+本项目的部署流程：
+
+```
+本地修改代码 → git commit → git push → Railway 自动重新部署
+```
+
+**详细步骤：**
+
+```bash
+# 1. 在本地修改代码后
+git add .
+git commit -m "改了什么"
+git push
+
+# 2. Railway 会自动检测到推送，1-2分钟内自动部署
+# 3. 去 Railway 项目页查看部署日志确认
+```
+
+> ⚠️ `data/db.json` 不会上传到 Git（在 .gitignore 里），用户的账号数据不会被覆盖。

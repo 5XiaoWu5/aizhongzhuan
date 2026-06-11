@@ -23,17 +23,47 @@
       "userId": "usr_1b8b8417870424dfb236",
       "createdAt": "2026-06-11T10:14:16.621Z",
       "expiresAt": "2026-06-18T10:14:16.622Z"
+    },
+    {
+      "id": "ses_a80614984d04920214b4",
+      "userId": "usr_1b8b8417870424dfb236",
+      "createdAt": "2026-06-11T11:55:11.255Z",
+      "expiresAt": "2026-06-18T11:55:11.255Z"
     }
   ],
-  "tokens": [],
-  "orders": [],
+  "tokens": [
+    {
+      "id": "tok_e11a97b28eb14cc2cc01",
+      "userId": "usr_1b8b8417870424dfb236",
+      "name": "我的密钥",
+      "tokenHash": "8931cf142303771fd5851738df28901db5945c1cb38d6e7c96497ca9e8c63939",
+      "prefix": "sk-2szypdzY4rcW8...",
+      "status": "active",
+      "createdAt": "2026-06-11T12:06:37.153Z",
+      "lastUsedAt": null
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_dc9e2de3fd46733809c2",
+      "userId": "usr_1b8b8417870424dfb236",
+      "amount": 1,
+      "quota": 10000,
+      "channel": "alipay",
+      "note": "",
+      "status": "pending",
+      "createdAt": "2026-06-11T12:06:41.608Z",
+      "confirmedAt": null
+    }
+  ],
   "settings": {
     "siteName": "Token Console",
     "lowestPriceCny": 1,
     "quotaPerCny": 10000,
     "alipayQr": "",
     "wechatQr": "",
-    "paymentNote": "付款后提交订单号，管理员确认后自动增加额度。"
+    "paymentNote": "付款后提交订单号，管理员确认后自动增加额度。",
+    "providerKeys": {}
   },
   "models": [
     {
