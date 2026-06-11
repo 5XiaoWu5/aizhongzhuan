@@ -1,0 +1,22 @@
+{
+  "name": "ai-relay-station",
+  "version": "2.0.0",
+  "description": "AI中转站 - 一站式AI模型API中转服务，支持OpenAI/Claude/Gemini/DeepSeek等20+主流模型",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "ai",
+    "relay",
+    "openai",
+    "claude",
+    "gemini",
+    "deepseek",
+    "api"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "private": true
+}

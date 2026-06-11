@@ -1,0 +1,305 @@
+{
+  "users": [
+    {
+      "id": "usr_1b8b8417870424dfb236",
+      "email": "3305816540@qq.com",
+      "passwordHash": "14f72105f90debdf13ecf9b44f50f166:ba7081334baf7fda79b0dfa7d628a0b99abb8ef027ee156a82b17329c018bf39cab2170005894576501df30913e8cd915a3abb9a5689fdf921315440a00dfe44",
+      "role": "admin",
+      "quota": 1000000,
+      "used": 0,
+      "status": "active",
+      "createdAt": "2026-06-11T10:05:33.719Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "ses_164a3f69b44d66d93284",
+      "userId": "usr_1b8b8417870424dfb236",
+      "createdAt": "2026-06-11T10:05:36.733Z",
+      "expiresAt": "2026-06-18T10:05:36.733Z"
+    },
+    {
+      "id": "ses_a0b0128fbc0e72b7be6f",
+      "userId": "usr_1b8b8417870424dfb236",
+      "createdAt": "2026-06-11T10:14:16.621Z",
+      "expiresAt": "2026-06-18T10:14:16.622Z"
+    }
+  ],
+  "tokens": [],
+  "orders": [],
+  "settings": {
+    "siteName": "Token Console",
+    "lowestPriceCny": 1,
+    "quotaPerCny": 10000,
+    "alipayQr": "",
+    "wechatQr": "",
+    "paymentNote": "付款后提交订单号，管理员确认后自动增加额度。"
+  },
+  "models": [
+    {
+      "id": "gpt-4o",
+      "provider": "OpenAI",
+      "category": "chat",
+      "name": "GPT-4o",
+      "desc": "OpenAI 最新多模态旗舰模型，支持文本、图像、音频",
+      "pricePer1k": 0.015,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "gpt-4o-mini",
+      "provider": "OpenAI",
+      "category": "chat",
+      "name": "GPT-4o Mini",
+      "desc": "轻量版 GPT-4o，性价比极高的日常对话模型",
+      "pricePer1k": 0.0006,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "gpt-4.1",
+      "provider": "OpenAI",
+      "category": "chat",
+      "name": "GPT-4.1",
+      "desc": "GPT-4 升级版，更强推理能力，适合复杂任务",
+      "pricePer1k": 0.012,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    },
+    {
+      "id": "o3",
+      "provider": "OpenAI",
+      "category": "reasoning",
+      "name": "o3",
+      "desc": "OpenAI 最强推理模型，深度思考解决难题",
+      "pricePer1k": 0.03,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "o4-mini",
+      "provider": "OpenAI",
+      "category": "reasoning",
+      "name": "o4-mini",
+      "desc": "轻量推理模型，快速逻辑推理",
+      "pricePer1k": 0.006,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "gpt-4-turbo",
+      "provider": "OpenAI",
+      "category": "chat",
+      "name": "GPT-4 Turbo",
+      "desc": "GPT-4 Turbo，经典高性能模型",
+      "pricePer1k": 0.03,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    },
+    {
+      "id": "dall-e-3",
+      "provider": "OpenAI",
+      "category": "image",
+      "name": "DALL·E 3",
+      "desc": "OpenAI 最新文生图模型，高质量图像生成",
+      "pricePer1k": 0.04,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "claude-opus-4",
+      "provider": "Anthropic",
+      "category": "chat",
+      "name": "Claude Opus 4",
+      "desc": "Anthropic 最强模型，卓越的复杂推理和创造力",
+      "pricePer1k": 0.018,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "claude-sonnet-4",
+      "provider": "Anthropic",
+      "category": "chat",
+      "name": "Claude Sonnet 4",
+      "desc": "平衡性能和速度，适合大多数任务的最佳选择",
+      "pricePer1k": 0.006,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "claude-haiku-4",
+      "provider": "Anthropic",
+      "category": "chat",
+      "name": "Claude Haiku 4",
+      "desc": "最快最轻量的 Claude，适合高并发简单任务",
+      "pricePer1k": 0.0018,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    },
+    {
+      "id": "claude-3.5-sonnet",
+      "provider": "Anthropic",
+      "category": "chat",
+      "name": "Claude 3.5 Sonnet",
+      "desc": "经典稳定版本，广泛兼容",
+      "pricePer1k": 0.006,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "provider": "Google",
+      "category": "chat",
+      "name": "Gemini 2.5 Pro",
+      "desc": "Google 最强模型，超大上下文窗口",
+      "pricePer1k": 0.007,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "provider": "Google",
+      "category": "chat",
+      "name": "Gemini 2.5 Flash",
+      "desc": "轻量高速版，适合实时交互场景",
+      "pricePer1k": 0.0015,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    },
+    {
+      "id": "gemini-2.0-flash",
+      "provider": "Google",
+      "category": "chat",
+      "name": "Gemini 2.0 Flash",
+      "desc": "经济高效的多模态模型",
+      "pricePer1k": 0.0005,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    },
+    {
+      "id": "deepseek-v3",
+      "provider": "DeepSeek",
+      "category": "chat",
+      "name": "DeepSeek V3",
+      "desc": "国产最强开源模型，性能媲美 GPT-4o",
+      "pricePer1k": 0.002,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "deepseek-r1",
+      "provider": "DeepSeek",
+      "category": "reasoning",
+      "name": "DeepSeek R1",
+      "desc": "DeepSeek 深度推理模型，CoT 思维链",
+      "pricePer1k": 0.004,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "grok-3",
+      "provider": "xAI",
+      "category": "chat",
+      "name": "Grok 3",
+      "desc": "Elon Musk 旗下 xAI 最新大模型，实时信息获取",
+      "pricePer1k": 0.006,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "llama-4-maverick",
+      "provider": "Meta",
+      "category": "chat",
+      "name": "Llama 4 Maverick",
+      "desc": "Meta 开源旗舰模型，多模态理解",
+      "pricePer1k": 0.002,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    },
+    {
+      "id": "mistral-large",
+      "provider": "Mistral",
+      "category": "chat",
+      "name": "Mistral Large",
+      "desc": "欧洲领先模型，多语言能力突出",
+      "pricePer1k": 0.004,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    },
+    {
+      "id": "midjourney",
+      "provider": "Midjourney",
+      "category": "image",
+      "name": "Midjourney V7",
+      "desc": "最受欢迎的专业AI绘画工具",
+      "pricePer1k": 0.05,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "stable-diffusion-3",
+      "provider": "Stability AI",
+      "category": "image",
+      "name": "Stable Diffusion 3",
+      "desc": "开源文生图模型，可本地部署",
+      "pricePer1k": 0.005,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    },
+    {
+      "id": "sora",
+      "provider": "OpenAI",
+      "category": "video",
+      "name": "Sora",
+      "desc": "OpenAI 视频生成模型，文本生成视频",
+      "pricePer1k": 0.1,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "github-copilot",
+      "provider": "GitHub",
+      "category": "code",
+      "name": "GitHub Copilot",
+      "desc": "AI 编程助手，实时代码补全和生成",
+      "pricePer1k": 0.003,
+      "currency": "USD",
+      "popular": true,
+      "status": "active"
+    },
+    {
+      "id": "cursor",
+      "provider": "Cursor",
+      "category": "code",
+      "name": "Cursor AI",
+      "desc": "AI-first IDE 底层模型调用",
+      "pricePer1k": 0.006,
+      "currency": "USD",
+      "popular": false,
+      "status": "active"
+    }
+  ],
+  "usages": []
+}
